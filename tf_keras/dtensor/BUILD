@@ -27,6 +27,7 @@ py_library(
     name = "dtensor",
     srcs = ["__init__.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
     ],
@@ -68,6 +69,7 @@ py_library(
     name = "layout_map",
     srcs = ["layout_map.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":dtensor",
         ":lazy_variable",
@@ -98,6 +100,7 @@ py_library(
     name = "integration_test_utils",
     srcs = ["integration_test_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":dtensor",
         ":layout_map",
@@ -174,6 +177,7 @@ py_library(
     name = "lazy_variable",
     srcs = ["lazy_variable.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
     ],
@@ -183,6 +187,7 @@ py_library(
     name = "utils",
     srcs = ["utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":dtensor",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -208,6 +213,7 @@ py_library(
     name = "test_util",
     srcs = ["test_util.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "@pypi//absl_py",  # absl/testing:parameterized
