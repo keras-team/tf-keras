@@ -10,7 +10,7 @@ def py_test(deps = [], data = [], kernels = [], **kwargs):
             "//tf_keras:no_keras_py_deps": ["//tf_keras/wheel:pypi_tf_keras_wheel_with_deps"],
         }),
         data = data + kernels,
-        **kwargs
+        **kwargs  # copybara:comment_replace **({"type_checking": False} | kwargs)
     )
 
 # This is a trimmed down version of tf_py_test since a lot of internal
