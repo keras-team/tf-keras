@@ -21,6 +21,7 @@ py_library(
         "__init__.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":convolutional",
         ":core",
@@ -39,6 +40,7 @@ py_library(
         "variable_scope_shim.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     visibility = [
         "//learning/brain/contrib:__subpackages__",
         "//tf_keras:friends",
@@ -57,6 +59,7 @@ py_library(
     name = "convolutional",
     srcs = ["convolutional.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":layers_base",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -68,6 +71,7 @@ py_library(
     name = "core",
     srcs = ["core.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":layers_base",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -79,6 +83,7 @@ py_library(
     name = "normalization",
     srcs = ["normalization.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":layers_base",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -90,6 +95,7 @@ py_library(
     name = "pooling",
     srcs = ["pooling.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":layers_base",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
