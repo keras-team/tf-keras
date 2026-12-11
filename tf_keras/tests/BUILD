@@ -150,6 +150,7 @@ py_library(
         "model_architectures.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//tf_keras",
         "//tf_keras/api:tf_keras_api",
@@ -177,6 +178,7 @@ py_library(
     name = "model_subclassing_test_util",
     srcs = ["model_subclassing_test_util.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//tf_keras",
         "//tf_keras/api:tf_keras_api",
@@ -392,6 +394,7 @@ py_library(
         "get_config_samples.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = ["//tf_keras/api:tf_keras_api"],
 )
 
@@ -405,6 +408,7 @@ py_test(
         "nomsan",
         "notsan",
     ],
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras/api:tf_keras_api",

@@ -37,6 +37,7 @@ py_library(
     name = "run_xprof",
     srcs = ["run_xprof.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     visibility = ["//visibility:private"],
 )
 
@@ -44,6 +45,7 @@ py_library(
     name = "layer_benchmarks_test_base",
     srcs = ["layer_benchmarks_test_base.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     visibility = ["//visibility:private"],
     deps = [
         ":run_xprof",
