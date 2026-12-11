@@ -18,6 +18,7 @@ py_library(
         "__init__.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":locally_connected1d",
         ":locally_connected2d",
@@ -28,6 +29,7 @@ py_library(
     name = "locally_connected_utils",
     srcs = ["locally_connected_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:backend",
@@ -40,6 +42,7 @@ py_library(
     name = "locally_connected1d",
     srcs = ["locally_connected1d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":locally_connected_utils",
         "//tf_keras:activations",
@@ -58,6 +61,7 @@ py_library(
     name = "locally_connected2d",
     srcs = ["locally_connected2d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":locally_connected_utils",
         "//tf_keras:activations",

@@ -16,6 +16,7 @@ py_library(
     name = "feature_column",
     srcs = ["__init__.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_feature_layer",
         ":dense_features",
@@ -28,6 +29,7 @@ py_library(
     name = "base_feature_layer",
     srcs = ["base_feature_layer.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras/engine:base_layer",
@@ -41,6 +43,7 @@ py_library(
         "dense_features.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_feature_layer",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -54,6 +57,7 @@ py_library(
         "dense_features_v2.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_feature_layer",
         ":dense_features",
@@ -92,6 +96,7 @@ py_library(
     name = "sequence_feature_column",
     srcs = ["sequence_feature_column.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_feature_layer",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
