@@ -35,12 +35,14 @@ py_library(
     name = "order_preserving_set",
     srcs = ["order_preserving_set.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
 )
 
 py_library(
     name = "utils",
     srcs = ["utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     visibility = [
         "//tf_keras/layers/rnn:__pkg__",
         "//tf_keras/models:__pkg__",
@@ -70,6 +72,7 @@ py_library(
         "serialized_attributes.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     visibility = [
         "//tf_keras/layers/preprocessing:__pkg__",
         "//tf_keras/layers/rnn:__pkg__",
@@ -144,6 +147,7 @@ py_binary(
     srcs = ["create_test_saved_model.py"],
     # copybara:uncomment strict_deps = False,
     tags = ["no_oss"],
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:regularizers",
