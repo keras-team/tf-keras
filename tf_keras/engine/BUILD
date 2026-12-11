@@ -31,6 +31,7 @@ py_library(
         "training_v1.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_layer",
         ":base_preprocessing_layer",
@@ -75,6 +76,7 @@ py_library(
     name = "base_layer_utils",
     srcs = ["base_layer_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:backend",
@@ -91,6 +93,7 @@ py_library(
         "base_layer_v1.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_layer_utils",
         ":input_spec",
@@ -121,6 +124,7 @@ py_library(
     name = "input_layer",
     srcs = ["input_layer.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_layer",
         ":keras_tensor",
@@ -137,6 +141,7 @@ py_library(
     name = "functional_utils",
     srcs = ["functional_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":input_layer",
         ":keras_tensor",
@@ -149,6 +154,7 @@ py_library(
     name = "data_adapter",
     srcs = ["data_adapter.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras/distribute",
@@ -162,6 +168,7 @@ py_library(
     name = "input_spec",
     srcs = ["input_spec.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:backend",
@@ -172,6 +179,7 @@ py_library(
     name = "keras_tensor",
     srcs = ["keras_tensor.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras/utils:object_identity",
@@ -184,6 +192,7 @@ py_library(
         "base_preprocessing_layer.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_layer",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -195,6 +204,7 @@ py_library(
     name = "node",
     srcs = ["node.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_layer_utils",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
