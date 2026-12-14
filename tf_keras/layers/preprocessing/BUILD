@@ -21,6 +21,7 @@ py_library(
         "__init__.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":category_encoding",
         ":discretization",
@@ -42,6 +43,7 @@ py_library(
         "discretization.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":preprocessing_utils",
         "@pypi//numpy",
@@ -61,6 +63,7 @@ py_library(
         "hashing.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":preprocessing_utils",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -77,6 +80,7 @@ py_library(
         "hashed_crossing.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":preprocessing_utils",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -93,6 +97,7 @@ py_library(
         "image_preprocessing.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":preprocessing_utils",
         "@pypi//numpy",
@@ -111,6 +116,7 @@ py_library(
         "index_lookup.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":preprocessing_utils",
         "@pypi//numpy",
@@ -131,6 +137,7 @@ py_library(
         "normalization.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":preprocessing_utils",
         "@pypi//numpy",
@@ -147,6 +154,7 @@ py_library(
         "integer_lookup.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":index_lookup",
         "@pypi//numpy",
@@ -162,6 +170,7 @@ py_library(
         "text_vectorization.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":preprocessing_utils",
         ":string_lookup",
@@ -183,6 +192,7 @@ py_library(
         "category_encoding.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":preprocessing_utils",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -200,6 +210,7 @@ py_library(
         "string_lookup.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":index_lookup",
         "@pypi//numpy",
@@ -214,6 +225,7 @@ py_library(
         "preprocessing_stage.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras/engine",
@@ -227,6 +239,7 @@ py_library(
     name = "preprocessing_test_utils",
     srcs = ["preprocessing_test_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "@pypi//numpy",
@@ -237,6 +250,7 @@ py_library(
     name = "preprocessing_utils",
     srcs = ["preprocessing_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras/utils:tf_utils",

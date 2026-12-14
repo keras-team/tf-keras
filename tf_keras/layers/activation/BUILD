@@ -18,6 +18,7 @@ py_library(
         "__init__.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":elu",
         ":leaky_relu",
@@ -32,6 +33,7 @@ py_library(
     name = "relu",
     srcs = ["relu.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//tf_keras:backend",
         "//tf_keras/engine:base_layer",
@@ -43,6 +45,7 @@ py_library(
     name = "softmax",
     srcs = ["softmax.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:backend",
@@ -55,6 +58,7 @@ py_library(
     name = "leaky_relu",
     srcs = ["leaky_relu.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//tf_keras:backend",
         "//tf_keras/engine:base_layer",
@@ -66,6 +70,7 @@ py_library(
     name = "prelu",
     srcs = ["prelu.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//tf_keras:backend",
         "//tf_keras:constraints",
@@ -81,6 +86,7 @@ py_library(
     name = "elu",
     srcs = ["elu.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//tf_keras:backend",
         "//tf_keras/engine:base_layer",
@@ -92,6 +98,7 @@ py_library(
     name = "thresholded_relu",
     srcs = ["thresholded_relu.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:backend",

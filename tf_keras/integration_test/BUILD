@@ -230,6 +230,7 @@ py_library(
     name = "preprocessing_test_utils",
     srcs = ["preprocessing_test_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_no_contrib"
         "//tf_keras/api:tf_keras_api",

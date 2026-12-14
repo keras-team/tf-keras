@@ -29,6 +29,7 @@ py_library(
         "rmsprop.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//tf_keras:backend",
         "//tf_keras:backend_config",

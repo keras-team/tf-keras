@@ -35,6 +35,7 @@ py_library(
     name = "mixed_precision_experimental",
     srcs = ["__init__.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":loss_scale_optimizer",
         ":policy",
@@ -47,6 +48,7 @@ py_library(
         "policy.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":device_compatibility_check",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -74,6 +76,7 @@ py_library(
     name = "device_compatibility_check",
     srcs = ["device_compatibility_check.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
     ],
@@ -96,6 +99,7 @@ py_library(
         "autocast_variable.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras/distribute",
@@ -120,6 +124,7 @@ py_library(
     name = "loss_scale_optimizer",
     srcs = ["loss_scale_optimizer.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras/optimizers/legacy:optimizers",
@@ -164,6 +169,7 @@ py_library(
     name = "test_util",
     srcs = ["test_util.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras",
