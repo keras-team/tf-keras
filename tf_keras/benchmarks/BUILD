@@ -29,6 +29,7 @@ package(
 py_library(
     name = "keras_benchmark_lib_pip",
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":benchmark_util",
         ":distribution_util",
@@ -40,6 +41,7 @@ py_library(
 py_library(
     name = "profiler_lib",
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     visibility = [
         "//learning/brain/contrib/keras_benchmark:__subpackages__",
         "//tf_keras:friends",
@@ -57,6 +59,7 @@ py_test(
     srcs = ["keras_cpu_benchmark_test.py"],
     # copybara:uncomment strict_deps = False,
     tags = COMMON_TAGS,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":benchmark_util",
         ":profiler_lib",
@@ -98,6 +101,7 @@ py_library(
         "benchmark_util.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":distribution_util",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_no_contrib"
@@ -110,6 +114,7 @@ py_test(
     srcs = ["benchmark_util_test.py"],
     # copybara:uncomment strict_deps = False,
     tags = COMMON_TAGS,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":benchmark_util",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_no_contrib"
@@ -121,6 +126,7 @@ py_library(
     name = "distribution_util",
     srcs = ["distribution_util.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_no_contrib"
     ],
@@ -133,6 +139,7 @@ py_test(
     tags = COMMON_TAGS + [
         "no_oss_py38",  # TODO(b/162044699)
     ],
+    # copybara:uncomment type_checking = False,
     deps = [
         ":benchmark_util",
         ":profiler_lib",
@@ -156,6 +163,7 @@ py_binary(
     srcs = ["model_memory_profile.py"],
     # copybara:uncomment strict_deps = False,
     tags = ["no_oss"],
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_no_contrib"
     ],
@@ -166,6 +174,7 @@ py_test(
     srcs = ["metrics_memory_benchmark_test.py"],
     # copybara:uncomment strict_deps = False,
     tags = COMMON_TAGS,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_no_contrib"
         "//tf_keras/api:tf_keras_api",

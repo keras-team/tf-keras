@@ -18,6 +18,7 @@ py_library(
         "legacy/__init__.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":audio_dataset",
         ":data_utils",
@@ -41,6 +42,7 @@ py_library(
     name = "control_flow_util",
     srcs = ["control_flow_util.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [],
 )
 
@@ -48,6 +50,7 @@ py_library(
     name = "kpl_test_utils",
     srcs = ["kpl_test_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//tf_keras",
         "//tf_keras/layers/preprocessing:string_lookup",
@@ -58,6 +61,7 @@ py_library(
     name = "data_utils",
     srcs = ["data_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":generic_utils",
         ":io_utils",
@@ -75,6 +79,7 @@ py_library(
         "losses_utils.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":data_utils",
         ":io_utils",
@@ -87,6 +92,7 @@ py_library(
     name = "io_utils",
     srcs = ["io_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":keras_logging",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -97,12 +103,14 @@ py_library(
     name = "keras_logging",
     srcs = ["keras_logging.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
 )
 
 py_library(
     name = "tf_utils",
     srcs = ["tf_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":object_identity",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -113,6 +121,7 @@ py_library(
     name = "traceback_utils",
     srcs = ["traceback_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
     ],
@@ -124,6 +133,7 @@ py_library(
         "generic_utils.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":io_utils",
         ":tf_contextlib",
@@ -139,6 +149,7 @@ py_library(
         "mode_keys.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
     ],
@@ -151,6 +162,7 @@ py_library(
         "layer_utils.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":engine_utils",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -165,6 +177,7 @@ py_library(
         "metrics_utils.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":generic_utils",
         ":tf_utils",
@@ -178,6 +191,7 @@ py_library(
         "version_utils.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
     ],
@@ -189,6 +203,7 @@ py_library(
         "np_utils.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "@pypi//numpy",
@@ -199,6 +214,7 @@ py_library(
     name = "object_identity",
     srcs = ["object_identity.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [],
 )
 
@@ -206,6 +222,7 @@ py_library(
     name = "tf_contextlib",
     srcs = ["tf_contextlib.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
     ],
@@ -215,6 +232,7 @@ py_library(
     name = "tf_inspect",
     srcs = ["tf_inspect.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
     ],
@@ -226,6 +244,7 @@ py_library(
         "vis_utils.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
     ],
@@ -237,6 +256,7 @@ py_library(
         "image_utils.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "@pypi//pillow",
@@ -249,6 +269,7 @@ py_library(
         "dataset_creator.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
     ],
@@ -261,6 +282,7 @@ py_library(
         "image_dataset.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":image_utils",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -276,6 +298,7 @@ py_library(
         "text_dataset.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "@pypi//numpy",
@@ -288,6 +311,7 @@ py_library(
         "timeseries_dataset.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "@pypi//numpy",
@@ -300,6 +324,7 @@ py_library(
         "audio_dataset.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "@pypi//numpy",
@@ -310,6 +335,7 @@ py_library(
     name = "sidecar_evaluator",
     srcs = ["sidecar_evaluator.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "@pypi//tensorboard_data_server",
@@ -320,6 +346,7 @@ py_library(
     name = "feature_space",
     srcs = ["feature_space.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:backend",
@@ -331,12 +358,14 @@ py_library(
     name = "timed_threads",
     srcs = ["timed_threads.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
 )
 
 py_library(
     name = "steps_per_execution_tuning",
     srcs = ["steps_per_execution_tuning.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "@pypi//numpy",
     ],

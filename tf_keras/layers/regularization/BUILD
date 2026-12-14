@@ -22,6 +22,7 @@ py_library(
     name = "regularization",
     srcs = ["__init__.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":activity_regularization",
         ":alpha_dropout",
@@ -38,6 +39,7 @@ py_library(
     name = "dropout",
     srcs = ["dropout.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:backend",
@@ -50,6 +52,7 @@ py_library(
     name = "spatial_dropout1d",
     srcs = ["spatial_dropout1d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":dropout",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -61,6 +64,7 @@ py_library(
     name = "spatial_dropout2d",
     srcs = ["spatial_dropout2d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":dropout",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -73,6 +77,7 @@ py_library(
     name = "spatial_dropout3d",
     srcs = ["spatial_dropout3d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":dropout",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -85,6 +90,7 @@ py_library(
     name = "gaussian_dropout",
     srcs = ["gaussian_dropout.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:backend",
@@ -98,6 +104,7 @@ py_library(
     name = "gaussian_noise",
     srcs = ["gaussian_noise.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:backend",
@@ -110,6 +117,7 @@ py_library(
     name = "activity_regularization",
     srcs = ["activity_regularization.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//tf_keras:regularizers",
         "//tf_keras/engine:base_layer",
@@ -120,6 +128,7 @@ py_library(
     name = "alpha_dropout",
     srcs = ["alpha_dropout.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:backend",

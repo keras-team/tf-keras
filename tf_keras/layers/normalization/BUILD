@@ -18,6 +18,7 @@ py_library(
         "__init__.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":batch_normalization",
         ":batch_normalization_v1",
@@ -32,6 +33,7 @@ py_library(
     name = "batch_normalization",
     srcs = ["batch_normalization.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:backend",
@@ -49,6 +51,7 @@ py_library(
     name = "batch_normalization_v1",
     srcs = ["batch_normalization_v1.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":batch_normalization",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -59,6 +62,7 @@ py_library(
     name = "group_normalization",
     srcs = ["group_normalization.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:constraints",
@@ -73,6 +77,7 @@ py_library(
     name = "layer_normalization",
     srcs = ["layer_normalization.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:constraints",
@@ -87,6 +92,7 @@ py_library(
     name = "unit_normalization",
     srcs = ["unit_normalization.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras/engine:base_layer",
@@ -97,6 +103,7 @@ py_library(
     name = "spectral_normalization",
     srcs = ["spectral_normalization.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras/engine:base_layer",

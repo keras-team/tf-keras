@@ -26,6 +26,7 @@ py_library(
         "distributed_training_utils_v1.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":distribute_coordinator_utils",
         "//tf_keras:backend",
@@ -44,6 +45,7 @@ py_library(
 py_library(
     name = "distribute_test_lib_pip",
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":dataset_creator_model_fit_test_base",
         ":distribute_strategy_test_lib",
@@ -60,6 +62,7 @@ py_library(
     name = "optimizer_combinations",
     srcs = ["optimizer_combinations.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras/optimizers",
@@ -73,6 +76,7 @@ py_library(
         "worker_training_state.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":distributed_file_utils",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -85,12 +89,14 @@ py_library(
     name = "model_collection_base",
     srcs = ["model_collection_base.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
 )
 
 py_library(
     name = "model_combinations",
     srcs = ["model_combinations.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":simple_models",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -101,6 +107,7 @@ py_library(
     name = "simple_models",
     srcs = ["simple_models.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":model_collection_base",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -114,6 +121,7 @@ py_library(
     name = "saved_model_test_base",
     srcs = ["saved_model_test_base.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":model_combinations",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -286,6 +294,7 @@ py_library(
         "distribute_strategy_test.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":distribute",
         ":multi_worker_testing_utils",
@@ -413,6 +422,7 @@ py_library(
         "keras_stateful_lstm_model_correctness_test.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":distribute",
         ":strategy_combinations",
@@ -656,6 +666,7 @@ py_library(
         "keras_utils_test.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":distribute",
         ":distribute_strategy_test_lib",
@@ -793,6 +804,7 @@ py_library(
         "multi_worker_testing_utils.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//tf_keras",
         "//tf_keras/optimizers/legacy:optimizers",
@@ -808,6 +820,7 @@ py_library(
     name = "tpu_strategy_test_utils",
     srcs = ["tpu_strategy_test_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "@pypi//absl_py",  # absl/flags
@@ -992,6 +1005,7 @@ py_library(
         "distributed_file_utils.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "@pypi//requests",
@@ -1012,6 +1026,7 @@ py_library(
     name = "strategy_combinations",
     srcs = ["strategy_combinations.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
     ],
@@ -1021,6 +1036,7 @@ py_library(
     name = "test_example",
     srcs = ["test_example.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras/legacy_tf_layers:core",
@@ -1035,6 +1051,7 @@ py_library(
         "distribute_coordinator_utils.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         # "//third_party/tensorflow/core/protobuf:for_core_protos_py_proto",
@@ -1048,6 +1065,7 @@ py_library(
         "dataset_creator_model_fit_test_base.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//tf_keras",
         "//tf_keras:callbacks",

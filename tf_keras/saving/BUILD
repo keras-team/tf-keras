@@ -27,6 +27,7 @@ py_library(
         "saving_api.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":h5_utils",
         ":object_registration",
@@ -57,6 +58,7 @@ py_library(
         "saving_lib.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":h5_utils",
         ":serialization_lib",
@@ -98,6 +100,7 @@ py_library(
         "h5_utils.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "@pypi//h5py",
     ],
@@ -109,6 +112,7 @@ py_library(
         "object_registration.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
 )
 
 py_library(
@@ -117,6 +121,7 @@ py_library(
         "serialization_lib.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":object_registration",
         ":serialization",
@@ -132,6 +137,7 @@ py_library(
         "legacy/serialization.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":object_registration",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"

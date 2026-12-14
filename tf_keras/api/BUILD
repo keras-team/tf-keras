@@ -24,6 +24,7 @@ py_library(
         ":tf_keras_python_api_gen_compat_v2",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -35,6 +36,7 @@ py_binary(
     name = "extractor_wrapper",
     srcs = ["extractor_wrapper.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         "//:tf_nightly_with_deps",  # # "//third_party/tensorflow/python/tools/api/generator2/extractor"
@@ -46,6 +48,7 @@ py_binary(
     name = "generator_wrapper",
     srcs = ["generator_wrapper.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         "//:tf_nightly_with_deps",  # # "//third_party/tensorflow/python/tools/api/generator2/generator"

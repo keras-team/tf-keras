@@ -18,6 +18,7 @@ py_library(
     name = "rnn",
     srcs = ["__init__.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":abstract_rnn_cell",
         ":base_rnn",
@@ -44,6 +45,7 @@ py_library(
     name = "rnn_utils",
     srcs = ["rnn_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras/utils:control_flow_util",
@@ -54,6 +56,7 @@ py_library(
     name = "abstract_rnn_cell",
     srcs = ["abstract_rnn_cell.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":rnn_utils",
         "//tf_keras/engine:base_layer",
@@ -64,6 +67,7 @@ py_library(
     name = "dropout_rnn_cell_mixin",
     srcs = ["dropout_rnn_cell_mixin.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:backend",
@@ -74,6 +78,7 @@ py_library(
     name = "gru_lstm_utils",
     srcs = ["gru_lstm_utils.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
     ],
@@ -83,6 +88,7 @@ py_library(
     name = "gru",
     srcs = ["gru.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_rnn",
         ":dropout_rnn_cell_mixin",
@@ -104,6 +110,7 @@ py_library(
     name = "gru_v1",
     srcs = ["gru_v1.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_rnn",
         ":gru",
@@ -120,6 +127,7 @@ py_library(
     name = "lstm",
     srcs = ["lstm.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_rnn",
         ":dropout_rnn_cell_mixin",
@@ -141,6 +149,7 @@ py_library(
     name = "lstm_v1",
     srcs = ["lstm_v1.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_rnn",
         ":lstm",
@@ -157,6 +166,7 @@ py_library(
     name = "stacked_rnn_cells",
     srcs = ["stacked_rnn_cells.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":rnn_utils",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -171,6 +181,7 @@ py_library(
     name = "base_rnn",
     srcs = ["base_rnn.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":dropout_rnn_cell_mixin",
         ":rnn_utils",
@@ -189,6 +200,7 @@ py_library(
     name = "simple_rnn",
     srcs = ["simple_rnn.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_rnn",
         ":dropout_rnn_cell_mixin",
@@ -209,6 +221,7 @@ py_library(
     name = "base_conv_rnn",
     srcs = ["base_conv_rnn.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_rnn",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -226,6 +239,7 @@ py_library(
     name = "base_conv_lstm",
     srcs = ["base_conv_lstm.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_conv_rnn",
         ":dropout_rnn_cell_mixin",
@@ -244,6 +258,7 @@ py_library(
     name = "conv_lstm1d",
     srcs = ["conv_lstm1d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_conv_lstm",
     ],
@@ -253,6 +268,7 @@ py_library(
     name = "conv_lstm2d",
     srcs = ["conv_lstm2d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_conv_lstm",
     ],
@@ -262,6 +278,7 @@ py_library(
     name = "conv_lstm3d",
     srcs = ["conv_lstm3d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_conv_lstm",
     ],
@@ -271,6 +288,7 @@ py_library(
     name = "base_cudnn_rnn",
     srcs = ["base_cudnn_rnn.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_rnn",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -283,6 +301,7 @@ py_library(
     name = "cudnn_lstm",
     srcs = ["cudnn_lstm.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_cudnn_rnn",
         ":gru_lstm_utils",
@@ -297,6 +316,7 @@ py_library(
     name = "cudnn_gru",
     srcs = ["cudnn_gru.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_cudnn_rnn",
         ":gru_lstm_utils",
@@ -311,6 +331,7 @@ py_library(
     name = "cell_wrappers",
     srcs = ["cell_wrappers.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":abstract_rnn_cell",
         ":lstm",
@@ -324,6 +345,7 @@ py_library(
     name = "legacy_cell_wrappers",
     srcs = ["legacy_cell_wrappers.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":cell_wrappers",
         ":legacy_cells",
@@ -335,6 +357,7 @@ py_library(
     name = "legacy_cells",
     srcs = ["legacy_cells.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:activations",
@@ -351,6 +374,7 @@ py_library(
     name = "base_wrapper",
     srcs = ["base_wrapper.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//tf_keras/engine:base_layer",
         "//tf_keras/utils:generic_utils",
@@ -361,6 +385,7 @@ py_library(
     name = "bidirectional",
     srcs = ["bidirectional.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_wrapper",
         ":rnn_utils",
@@ -378,6 +403,7 @@ py_library(
     name = "time_distributed",
     srcs = ["time_distributed.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_wrapper",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"

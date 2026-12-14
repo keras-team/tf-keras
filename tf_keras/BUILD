@@ -36,6 +36,7 @@ py_library(
         "__init__.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":backend",
         ":engine",
@@ -71,6 +72,7 @@ py_library(
     name = "backend",
     srcs = ["backend.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":backend_config",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -88,6 +90,7 @@ py_library(
     name = "backend_config",
     srcs = ["backend_config.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
     ],
@@ -101,6 +104,7 @@ py_library(
         "//tf_keras/models",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//tf_keras/engine",
     ],
@@ -112,6 +116,7 @@ py_library(
         "activations.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":backend",
         "//tf_keras/layers/activation",
@@ -124,6 +129,7 @@ py_library(
     name = "base_layer",
     srcs = [],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//tf_keras/engine:base_layer",
     ],
@@ -135,6 +141,7 @@ py_library(
         "callbacks.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":backend",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -155,6 +162,7 @@ py_library(
         "callbacks_v1.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":backend",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -169,6 +177,7 @@ py_library(
         "constraints.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":backend",
         "//tf_keras/utils:engine_utils",
@@ -181,6 +190,7 @@ py_library(
         "losses.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":backend",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -197,6 +207,7 @@ py_library(
         "regularizers.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":backend",
         "//tf_keras/utils:engine_utils",
@@ -210,6 +221,7 @@ py_library(
 #     name = "url_utils",
 #     srcs = ["google/url_utils.py"],
 #     # copybara:uncomment strict_deps = False,
+#     # copybara:uncomment type_checking = False,
 #     deps = ["//pyglib/contrib/google_ssl"],
 # )
 # copybara:uncomment_end
@@ -221,10 +233,10 @@ py_library(
 #     name = "distribute_utils",
 #     srcs = ["google/distribute_utils.py"],
 #     # copybara:uncomment strict_deps = False,
+#     # copybara:uncomment type_checking = False,
 #     deps = [
 #         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
 #         "@pypi//requests",
-#         "@pypi//six",
 #     ],
 # )
 # copybara:uncomment_end

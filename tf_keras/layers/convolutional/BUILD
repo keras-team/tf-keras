@@ -16,6 +16,7 @@ py_library(
         "__init__.py",
     ],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":conv1d",
         ":conv1d_transpose",
@@ -49,6 +50,7 @@ py_library(
     name = "base_conv",
     srcs = ["base_conv.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
         "//tf_keras:activations",
@@ -65,6 +67,7 @@ py_library(
     name = "conv1d",
     srcs = ["conv1d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_conv",
         "//tf_keras:activations",
@@ -79,6 +82,7 @@ py_library(
     name = "conv2d",
     srcs = ["conv2d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_conv",
         "//tf_keras:activations",
@@ -93,6 +97,7 @@ py_library(
     name = "conv3d",
     srcs = ["conv3d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_conv",
         "//tf_keras:activations",
@@ -107,6 +112,7 @@ py_library(
     name = "conv1d_transpose",
     srcs = ["conv1d_transpose.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":conv1d",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -125,6 +131,7 @@ py_library(
     name = "conv2d_transpose",
     srcs = ["conv2d_transpose.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":conv2d",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -144,6 +151,7 @@ py_library(
     name = "conv3d_transpose",
     srcs = ["conv3d_transpose.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":conv3d",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -162,6 +170,7 @@ py_library(
     name = "base_separable_conv",
     srcs = ["base_separable_conv.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_conv",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -178,6 +187,7 @@ py_library(
     name = "separable_conv1d",
     srcs = ["separable_conv1d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_separable_conv",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -193,6 +203,7 @@ py_library(
     name = "separable_conv2d",
     srcs = ["separable_conv2d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_separable_conv",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -208,6 +219,7 @@ py_library(
     name = "base_depthwise_conv",
     srcs = ["base_depthwise_conv.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_conv",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -223,6 +235,7 @@ py_library(
     name = "depthwise_conv1d",
     srcs = ["depthwise_conv1d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_depthwise_conv",
         "//:tf_nightly_with_deps",  # "//third_party/py/tensorflow:tensorflow_core"
@@ -235,6 +248,7 @@ py_library(
     name = "depthwise_conv2d",
     srcs = ["depthwise_conv2d.py"],
     # copybara:uncomment strict_deps = False,
+    # copybara:uncomment type_checking = False,
     deps = [
         ":base_depthwise_conv",
         "//tf_keras:backend",
